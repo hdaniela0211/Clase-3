@@ -1,0 +1,25 @@
+:root {
+    --color-primario: rgb(102, 129, 179);
+
+    --color-secundario: beige;
+}
+body {
+    height: 100vh; /*Usar para adaptar gradient background*/
+    color: beige;
+    background-image:url(https://img.freepik.com/vector-gratis/patron-codigo-binario-sobre-fondo-azul-oscuro_53876-116183.jpg?semt=ais_hybrid&w=740&q=80);
+   
+} 
+h1 {
+    font-family: 'Times New Roman', Times, serif; /*https://fonts.google.com*/
+     color: var(--color-secundario);
+     text-decoration: underline wavy aquamarine;
+    
+}
+ p {
+    font-size: medium;
+    font-weight: bold; /*grosor de letra o negrita*/
+    text-transform: lowercase; /*Aplica a todo el texto la propiedad*/
+    text-align: justify;
+    letter-spacing: 2px;
+    line-height: 2.5;
+ }
